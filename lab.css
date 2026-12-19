@@ -1,0 +1,85 @@
+* { box-sizing: border-box }
+:root {
+  --ink: #152947; --quiet: #4f6177; --border: #d1dee4; --blue: #2453c4;
+  --sea: #007865; --rust: #a34112; --ground: #f3f7f8;
+}
+body { margin:0; font: 16px/1.5 "Segoe UI",system-ui,sans-serif; color:var(--ink);
+       background:var(--ground); font-variant-numeric:tabular-nums }
+.wrap { width:min(1120px,91%); margin:auto }
+header { background:white; border-bottom:1px solid var(--border) }
+header .wrap, .line, label, .legend, #readout { display:flex; align-items:center; gap:12px }
+header .wrap { height:68px; font-weight:700; font-size:20px; letter-spacing:-.6px }
+header svg { color:var(--sea) }
+a, button { color:var(--blue); font:inherit; cursor:pointer }
+a { margin-left:auto; font-size:14px; font-weight:600; letter-spacing:0; text-underline-offset:4px }
+a span { margin-left:3px }
+button { background:none; border:0; padding:4px; font-size:14px; font-weight:600 }
+button:hover { text-decoration:underline }
+:focus-visible { outline:3px solid #ae4d00; outline-offset:3px }
+h1,h2,p { margin:0 }
+h1 { font-size:clamp(32px,4.2vw,53px); letter-spacing:-.045em; line-height:1.12; margin-top:40px }
+h2 { font-size:23px; line-height:1.2; letter-spacing:-.035em }
+p { color:var(--quiet); margin-top:10px }
+.experiment { display:grid; grid-template-columns:minmax(0,1fr) 310px;
+  background:white; border:1px solid var(--border); margin-top:25px; border-radius:16px }
+.plot { min-width:0; padding:25px 32px 12px }
+.legend { gap:24px; font-weight:600; font-size:15px }
+.legend span { display:flex; align-items:center; gap:7px }
+.legend span:before { content:""; width:21px; border-top:3px solid var(--blue) }
+.legend span + span:before { border-color:var(--sea); border-top-style:dashed }
+.axis, .unit, .note, #split { font-size:14px; color:var(--quiet) }
+.unit { margin-top:14px }
+.axis { text-align:center }
+#chart { display:block; width:100%; height:235px; cursor:crosshair; touch-action:pan-y }
+#chart text { font:13px "Segoe UI",sans-serif; fill:var(--quiet) }
+#readout { flex-wrap:wrap; font-size:14px; gap:4px 20px; margin-top:18px; border-top:1px solid var(--border); padding:14px 0 4px }
+#readout b { font-size:17px }
+#readout span:first-child { color:var(--blue) }
+#readout span + span { color:var(--sea) }
+.controls { padding:26px; border-left:1px solid var(--border); background:#f9fbfd; border-radius:0 16px 16px 0 }
+.line, label { justify-content:space-between }
+label { margin-top:21px; color:var(--quiet); font-size:15px; font-weight:500 }
+output { color:var(--ink); font-weight:700 }
+input { margin:8px 0 0; width:100%; accent-color:var(--sea); cursor:pointer }
+#rate { accent-color:var(--blue) }
+.inspect { border-top:1px solid var(--border); margin-top:18px }
+#split { margin-top:12px }
+#split strong { display:block; color:var(--ink); font-size:17px; margin-bottom:3px }
+.note { max-width:87ch; margin-top:15px }
+.sample { margin:40px 0 72px }
+.sample h2 { font-size:30px }
+#figures { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin:25px 0 }
+#figures span { font-size:14px; color:var(--quiet) }
+#figures b { display:block; font-size:26px; color:var(--ink); letter-spacing:-.03em }
+.rows { display:grid; gap:5px }
+.rows button { display:grid; grid-template-columns:100px 1fr 74px 98px; gap:10px;
+  align-items:center; text-align:left; color:var(--ink); font-size:15px;
+  padding:13px 18px; border:1px solid transparent; border-radius:8px; background:white }
+.rows button:hover, .rows button[aria-pressed=true] { border-color:var(--blue); text-decoration:none }
+.rows svg { width:100%; height:20px }
+.rows span { text-align:right }
+.rows .passed { color:var(--sea) }
+.rows .late { color:var(--rust) }
+#detail { margin-top:18px; padding:20px 24px; background:#e3eef4; border-radius:10px }
+#detail p { color:var(--ink); max-width:80ch }
+#detail p:first-child { margin:0 }
+#error { color:var(--rust) }
+@media(max-width:850px) {
+  .experiment { grid-template-columns:1fr }
+  .controls { border-left:0; border-top:1px solid var(--border); border-radius:0 0 16px 16px }
+  .plot { padding:21px 18px 14px }
+  #figures { grid-template-columns:repeat(2,1fr) }
+  .rows button { grid-template-columns:1fr auto auto; padding:10px 14px }
+  .rows svg { grid-row:2; grid-column:1 / -1 }
+}
+@media(max-width:520px) {
+  header .wrap { font-size:16px; gap:5px; height:55px }
+  header svg { width:24px }
+  a { font-size:12px }
+  h1 { margin-top:28px }
+  .controls { padding:18px }
+  .legend { font-size:14px; gap:18px }
+  #chart { height:203px }
+  #readout { font-size:13px; gap:6px 14px }
+  #readout b { font-size:15px }
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM serving lab</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/lab.css">
+<script src="/lab.js" defer></script>
+</head>
+<body>
+<header><div class="wrap">
+  <svg width="35" height="28" viewBox="0 0 35 28" aria-hidden="true">
+    <path d="M2 22V12M9 22V4M16 22V9M23 22V17M30 22V6" stroke="currentColor" stroke-width="4"/>
+  </svg>
+  LLM serving lab
+  <a href="/example.json" download="example.json">Download sample <span aria-hidden="true">↓</span></a>
+</div></header>
+<main class="wrap">
+<h1>How many replies arrive on time?</h1>
+<p>Compare completed requests with those that meet both deadlines. Adjust either limit to see what changes.</p>
+<div id="error" role="alert"></div>
+<section class="experiment">
+  <div class="plot">
+    <div class="legend"><span>Throughput</span><span>Goodput</span></div>
+    <div class="unit">Replies per second</div>
+    <svg id="chart" role="img" aria-label="Simulated throughput and goodput by arrival rate"></svg>
+    <div class="axis">Incoming requests per second</div>
+    <div id="readout" aria-live="polite"></div>
+  </div>
+  <div class="controls">
+    <div class="line"><h2>Deadlines</h2><button id="reset">Reset</button></div>
+    <label for="first">First token <output id="firstValue" for="first">300 ms</output></label>
+    <input id="first" type="range" min="50" max="800" step="10" value="300">
+    <label for="finish">Complete reply <output id="finishValue" for="finish">500 ms</output></label>
+    <input id="finish" type="range" min="100" max="1500" step="10" value="500">
+    <div class="inspect">
+      <label for="rate">Inspect load <output id="loadValue" for="rate"></output></label>
+      <input id="rate" type="range" min="1" max="16" step="1" value="9">
+      <div id="split"></div>
+    </div>
+  </div>
+</section>
+<p class="note">Simulation with 120 requests per load and four processing slots. A slow first token counts as a late start, even when the reply also finishes late.</p>
+<section class="sample">
+  <h2>Four replies in two seconds</h2>
+  <p>Select a request to inspect the wait and the gaps between tokens. This small example uses the same deadlines as the simulation above.</p>
+  <div id="figures"></div>
+  <div class="rows" id="rows"></div>
+  <div id="detail" aria-live="polite"></div>
+</section>
+</main>
+</body>
+</html>
