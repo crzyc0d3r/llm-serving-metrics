@@ -86,14 +86,4 @@ Compare the [benchmark metrics](https://docs.vllm.ai/en/stable/cli/bench/serve/)
 | [test_lab.py](test_lab.py) | Exercises the actual CLI, example download, HTTP controls and error responses. |
 | [requirements.txt](requirements.txt) | Records the standard-library runtime. |
 
-```mermaid
-flowchart LR
-    A[JSON trace or example] --> B[Validate stages]
-    C[Simulated load sweep] --> B
-    B --> D[Token gaps and request times]
-    D --> E[Percentiles and deadline counts]
-    E --> F[CLI JSON]
-    E --> G[Local HTTP API]
-    G --> H[Curves and timelines]
-    H -->|Change deadlines| G
-```
+![Four successful replies yield 2 replies per second, but only 1.5 per second meet both deadlines.](docs/architecture.svg)

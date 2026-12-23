@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 789" width="960" height="789" role="img" aria-labelledby="title desc" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+  <title id="title">Four successful replies yield 2 replies per second, but only 1.5 per second meet both deadlines.</title>
+  <desc id="desc">The lab validates a JSON trace or simulated load, measures stages and token gaps, then computes percentiles and counts deadline misses. The example plots time since each request was sent. B gets its first token in 280 ms but takes 650 ms to finish. The CLI writes JSON and the local API recalculates charts when deadlines change.</desc>
+  <rect x="1" y="1" width="958" height="787" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+  <rect x="62.5" y="24" width="365" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="268" y="61" font-size="24" font-weight="700" text-anchor="middle" fill="#10213a">Trace or example</text>
+  <rect x="86.5" y="40" width="30" height="6" rx="3" fill="#277c83" stroke="none" stroke-width="1.6"/>
+  <rect x="86.5" y="50" width="30" height="6" rx="3" fill="#338f9c" stroke="none" stroke-width="1.6"/>
+  <rect x="86.5" y="60" width="30" height="6" rx="3" fill="#315e9c" stroke="none" stroke-width="1.6"/>
+  <rect x="525.5" y="24" width="379" height="58" rx="29" fill="#dae8fa" stroke="none" stroke-width="1.6"/>
+  <text x="738" y="61" font-size="24" font-weight="700" text-anchor="middle" fill="#10213a">Simulated load</text>
+  <path d="M549.5 48v10" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M555.5 41v24" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M561.5 36v34" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M567.5 44v18" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M573.5 39v28" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M579.5 47v12" stroke="#13b6a4" stroke-width="3.7" fill="none"/>
+  <path d="M245 82 V100 Q245 114 260 114 H395 Q410 114 410 128 V136" stroke="#57e0cb" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#57e0cb" transform="translate(410 146)"/>
+  <path d="M715 82 V100 Q715 114 700 114 H565 Q550 114 550 128 V136" stroke="#8eb5ff" stroke-width="3" fill="none"/>
+  <polygon points="0,0 -7,-12 7,-12" fill="#8eb5ff" transform="translate(550 146)"/>
+  <rect x="135" y="149" width="690" height="82" rx="15" fill="#1e3147" stroke="#809bb8" stroke-width="1.6"/>
+  <text x="480" y="182" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Validate the timeline</text>
+  <text x="480" y="210" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Measure stages and token gaps, then compute percentiles.</text>
+  <text x="480" y="278" font-size="27" font-weight="700" text-anchor="middle" fill="#f1f5fc">Four replies in a two-second window</text>
+  <text x="480" y="310" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Each row starts when the request is sent. Dots mark token arrivals.</text>
+  <path d="M433 366V538" stroke="#8eb5ff" stroke-width="2" fill="none" stroke-dasharray="8 8"/>
+  <text x="433" y="354" font-size="18" font-weight="600" text-anchor="middle" fill="#8eb5ff">First token · 300 ms</text>
+  <path d="M633 366V538" stroke="#ffad79" stroke-width="2" fill="none" stroke-dasharray="8 8"/>
+  <text x="633" y="354" font-size="18" font-weight="600" text-anchor="middle" fill="#ffad79">Finish · 500 ms</text>
+  <text x="94" y="396" font-size="21" font-weight="600" text-anchor="middle" fill="#f1f5fc">A</text>
+  <path d="M133 389h670" stroke="#283d53" stroke-width="6" fill="none"/>
+  <path d="M133 389h250" stroke="#8eb5ff" stroke-width="5" fill="none"/>
+  <path d="M383 389H533" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <circle cx="383" cy="389" r="7" fill="#8eb5ff" stroke="#101b2a" stroke-width="2"/>
+  <circle cx="423" cy="389" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="2"/>
+  <circle cx="503" cy="389" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="2"/>
+  <circle cx="533" cy="389" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="2"/>
+  <text x="869" y="396" font-size="20" font-weight="600" text-anchor="middle" fill="#57e0cb">400 ms</text>
+  <text x="94" y="438" font-size="21" font-weight="600" text-anchor="middle" fill="#f1f5fc">B</text>
+  <path d="M133 431h670" stroke="#283d53" stroke-width="6" fill="none"/>
+  <path d="M133 431h280" stroke="#8eb5ff" stroke-width="5" fill="none"/>
+  <path d="M413 431H633" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <path d="M633 431H783" stroke="#ffad79" stroke-width="5" fill="none"/>
+  <circle cx="413" cy="431" r="7" fill="#8eb5ff" stroke="#101b2a" stroke-width="2"/>
+  <circle cx="593" cy="431" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="2"/>
+  <circle cx="783" cy="431" r="7" fill="#ffad79" stroke="#101b2a" stroke-width="2"/>
+  <text x="869" y="438" font-size="20" font-weight="600" text-anchor="middle" fill="#ffad79">650 ms</text>
+  <text x="94" y="480" font-size="21" font-weight="600" text-anchor="middle" fill="#f1f5fc">C</text>
+  <path d="M133 473h670" stroke="#283d53" stroke-width="6" fill="none"/>
+  <path d="M133 473h220" stroke="#8eb5ff" stroke-width="5" fill="none"/>
+  <path d="M353 473H483" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <circle cx="353" cy="473" r="7" fill="#8eb5ff" stroke="#101b2a" stroke-width="2"/>
+  <circle cx="423" cy="473" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="2"/>
+  <circle cx="483" cy="473" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="2"/>
+  <text x="869" y="480" font-size="20" font-weight="600" text-anchor="middle" fill="#57e0cb">350 ms</text>
+  <text x="94" y="522" font-size="21" font-weight="600" text-anchor="middle" fill="#f1f5fc">D</text>
+  <path d="M133 515h670" stroke="#283d53" stroke-width="6" fill="none"/>
+  <path d="M133 515h280" stroke="#8eb5ff" stroke-width="5" fill="none"/>
+  <path d="M413 515H613" stroke="#57e0cb" stroke-width="5" fill="none"/>
+  <circle cx="413" cy="515" r="7" fill="#8eb5ff" stroke="#101b2a" stroke-width="2"/>
+  <circle cx="613" cy="515" r="7" fill="#57e0cb" stroke="#101b2a" stroke-width="2"/>
+  <text x="869" y="522" font-size="20" font-weight="600" text-anchor="middle" fill="#57e0cb">480 ms</text>
+  <text x="480" y="572" font-size="21" font-weight="600" text-anchor="middle" fill="#ffad79">B gets its first token on time but finishes 150 ms late.</text>
+  <rect x="50" y="600" width="390" height="82" rx="15" fill="#192e4e" stroke="#456ca6" stroke-width="1.6"/>
+  <text x="245" y="633" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Throughput · 2/s</text>
+  <text x="245" y="661" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">All four requests succeed.</text>
+  <rect x="520" y="600" width="390" height="82" rx="15" fill="#103633" stroke="#317e75" stroke-width="1.6"/>
+  <text x="715" y="633" font-size="24" font-weight="700" text-anchor="middle" fill="#f1f5fc">Goodput · 1.5/s</text>
+  <text x="715" y="661" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Three meet both deadlines.</text>
+  <text x="480" y="729" font-size="25" font-weight="700" text-anchor="middle" fill="#f1f5fc">CLI JSON   ·   Interactive curves and timelines</text>
+  <text x="480" y="761" font-size="20" font-weight="400" text-anchor="middle" fill="#c0cfe2">Send custom JSON to the CLI. Adjust deadlines in the dashboard via its local API.</text>
+</svg>
